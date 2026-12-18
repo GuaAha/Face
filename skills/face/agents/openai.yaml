@@ -1,0 +1,9 @@
+interface:
+  display_name: "Face"
+  short_description: "用 TapNow Nano Banana 3 生成原创人像锚点图，支持六种情绪与自定义姿态"
+  default_prompt: "请用 $face 分析我的样貌参考和个性化要求，按人物气质选择或沿用我指定的情绪与姿态，以原创人像模式在 TapNow 用 Nano Banana 3 生成一张 4K、4:5 的棚拍锚点图，交付 3634 × 4544 px。"
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "tapnow"
+      description: "TapNow 官方连接，用于核对模型、上传指定参考、估价、单张生图和获取结果。"

@@ -1,0 +1,4 @@
+* text=auto eol=lf
+skills/face/** -text
+*.png binary
+*.jpg binary

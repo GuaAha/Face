@@ -1,0 +1,15 @@
+{
+  "tapnow": {
+    "model": "nano-banana-3",
+    "resolution": "4K",
+    "aspect_ratio": "4:5",
+    "count": 1,
+    "enable_google_search": false,
+    "enable_image_search": false
+  },
+  "output": {
+    "width": 3634,
+    "height": 4544,
+    "headroom": 0.1
+  }
+}
